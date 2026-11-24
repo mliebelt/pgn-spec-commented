@@ -8,7 +8,7 @@ It will not implement the specification, there are already many implementations 
 
 ## Ideas
 
-I got the idea to start with this when reading about [fsmoscas PGN-Standard](https://github.com/fsmosca/PGN-Standard) repository. The goal here is slighly different, he tries to change the standard.
+I got the idea to start with this when reading about [fsmoscas PGN-Standard](https://github.com/fsmosca/PGN-Standard)) repository. The goal here is slighly different, he tries to change the standard.
 
 So what should be done here:
 
